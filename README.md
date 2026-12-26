@@ -1,15 +1,17 @@
 # Tadaa Jeucons
 
-A responsive, English-language contact lens catalogue demo. Customers can filter sample styles, choose left and right prescription powers, set a quantity, and copy an inquiry message.
+Independent, mobile-first contact lens browsing and inquiry app for Amanda’s Jeucons agent business. Customer catalogue entries were transcribed from the 6 November 2026 supplier PDF. The app does not display supplier inventory or costs. Prices and exact powers are marked for confirmation because the source materials did not verify them. Product photos are withheld until reuse permission is confirmed.
 
-## Preview
+## Live app
 
-Open `index.html` in a browser.
+- Customer catalogue: https://tadaa-jeucons.pages.dev/
+- Admin dashboard: https://tadaa-jeucons.pages.dev/admin.html
+- Admin access uses Supabase Auth and database-level Row Level Security. An administrator must first sign in with their own Supabase Auth account and be explicitly added to `public.admin_users` by the project owner.
 
-## Before publishing
+## Deployment
 
-The product names, prices, colours, power ranges, and image areas are placeholders. Replace them with Amanda's verified Jeucons catalogue and approved product photos. This front end does not connect to supplier stock, Firebase, user accounts, payments, or a live order system. Stock is intentionally not displayed.
+Cloudflare Pages deploys the repository root from the `main` branch with no build command. Supabase migrations are in `supabase/migrations/`. The browser config contains only the public Supabase publishable key; private operations rely on RLS.
 
-## GitHub Pages
+## Current limitations
 
-Once this folder is committed to a separate repository, enable GitHub Pages for the `main` branch and the repository root.
+Supplier prices and live inventory are not in the source catalogue. Image reuse permission has not been confirmed. The database and admin UI support manual inventory maintenance, CSV product import/export and inquiry workflows; no automatic supplier sync or online payment is enabled.
