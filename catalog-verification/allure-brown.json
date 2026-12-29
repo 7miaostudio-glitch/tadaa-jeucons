@@ -1,0 +1,36 @@
+{
+  "source": "https://www.jeucons.my/product/allure-brown-14-5mm/",
+  "verified_on": "2026-12-29",
+  "products": [
+    {
+      "wearing_duration": "Monthly",
+      "name": "Allure",
+      "colour": "Brown",
+      "power_codes": [
+        0,
+        100,
+        150,
+        200,
+        250,
+        300,
+        350,
+        400,
+        450,
+        500
+      ],
+      "diopters": [
+        0,
+        -1,
+        -1.5,
+        -2,
+        -2.5,
+        -3,
+        -3.5,
+        -4,
+        -4.5,
+        -5
+      ]
+    }
+  ],
+  "note": "Exact options from supplier product Additional information. Do not infer missing powers. This file is a verification record, not yet applied to Supabase."
+}
